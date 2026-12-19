@@ -4,7 +4,7 @@ additional library for cl-collider
 
 |---------+----------------------------------------------------|
 | source  | git:https://github.com/byulparan/sc-extensions.git |
-| commit  | 9541f4e                                            |
+| commit  | 8cabab2                                            |
 | systems | sc-extensions                                      |
 |---------+----------------------------------------------------|
   
